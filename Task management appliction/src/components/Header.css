@@ -1,0 +1,46 @@
+.header{
+    width:1229px;
+    height:70px;
+    display: flex;
+}
+
+.logo-img{
+    width:58.19px;
+    height:59.4px;
+    top:7px;
+    left:69px;
+    margin-left: 30px;
+    margin-top: 5px;
+}
+.navebar{
+    display: flex;
+    margin-left: 720px;
+    margin-top: 23px;
+    
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.one{
+    margin-left: 40px;
+}
+li{
+    list-style-type: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    size: 14px;
+    
+ }
+
+.logo-name{
+    margin-left: 10px;
+    margin-top: 13px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    
+}
+ 
+

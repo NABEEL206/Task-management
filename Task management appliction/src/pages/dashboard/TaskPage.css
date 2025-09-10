@@ -1,0 +1,167 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fafafa;
+}
+
+.task-page {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: white;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+}
+#lg{
+    height: 20px;
+}
+.logooo {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.calendar-box {
+  background: #f2f2f2;
+  height: 270px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+
+.tasks {
+  margin-top: 20px;
+}
+
+.task-item {
+  background: #fff;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  padding: 8px 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.no-task {
+  color: gray;
+  font-size: 14px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  margin-left: 20px;
+  margin-bottom: -25px;
+}
+
+/* Color Picker */
+.color-picker {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+  margin-left: 20px;
+}
+
+.color-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.color-circle.active {
+  border: 2px solid black;
+  transform: scale(1.1);
+}
+
+/* Repeat Section */
+.repeat-box {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-top: 70px;
+  margin-left: -490px;
+}
+
+.toggle-btns button {
+  background: #f2f2f2;
+  border: none;
+  margin: 5px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.toggle-btns .active {
+  background: #2c659d;
+  color: white;
+}
+
+.week-days {
+  margin-top: 10px;
+}
+
+.day-circle {
+  display: inline-block;
+  background: #f2f2f2;
+  border-radius: 20px;
+  padding: 5px 10px;
+  margin: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.day-circle.selected {
+  background: #2c659d;
+  color: white;
+}
+
+/* Save Button */
+.save-btn {
+  background: #2c659d;
+  color: white;
+  font-size: 18px;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-top: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  margin-left: 200px;
+}
+
+/* calender */
+.custom-calendar {
+  border: none !important;
+  background: #f2f2f2;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.react-calendar__tile {
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.react-calendar__tile:hover {
+  background: #ddd;
+}
+
+.react-calendar__tile--active {
+  background: #000 !important;
+  color: #fff !important;
+  border-radius: 6px;
+}
